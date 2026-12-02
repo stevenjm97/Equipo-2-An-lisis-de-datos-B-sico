@@ -1,0 +1,40 @@
+evento_id,fecha,tipo_evento,sector_cliente,ciudad,asistentes,precio_venta,costo_estimado,costo_real,estado,regla
+EV222,2025-04-31,Fiesta corporativa,Financiero,Medellín,187,29480000,20530000,25610000.0,realizado,Fecha imposible
+EV401,2026-02-30,Fiesta corporativa,Financiero,Bogotá,403,49030000,34230000,38700000.0,realizado,Fecha imposible
+EV007,2024-01-12 00:00:00,Conferencia,Educación,Medellín,191,33580000,21030000,,cancelado,Cargo por costo real del evento
+EV013,2024-01-31 00:00:00,Feria comercial,Tecnología,Medellín,726,63570000,46680000,,cancelado,Cargo por costo real del evento
+EV044,2024-04-01 00:00:00,Lanzamiento de producto,Comercio,Bogotá,262,54270000,34620000,,cancelado,Cargo por costo real del evento
+EV054,2024-04-20 00:00:00,Lanzamiento de producto,Tecnología,Medellín,216,50750000,32080000,,cancelado,Cargo por costo real del evento
+EV055,2024-04-24 00:00:00,Feria comercial,Tecnología,Medellín,488,42170000,29730000,,cancelado,Cargo por costo real del evento
+EV065,2024-05-10 00:00:00,Capacitación,Comercio,Medellín,46,11300000,6570000,,cancelado,Cargo por costo real del evento
+EV072,2024-05-29 00:00:00,Conferencia,Tecnología,Medellín,249,46120000,28210000,,cancelado,Cargo por costo real del evento
+EV104,2024-08-14 00:00:00,Feria comercial,Tecnología,Bogotá,618,53140000,37520000,,realizado,Cargo por costo real del evento
+EV149,2024-11-26 00:00:00,Fiesta corporativa,Financiero,Bogotá,163,24270000,17210000,,cancelado,Cargo por costo real del evento
+EV174,2025-01-20 00:00:00,Fiesta corporativa,Financiero,Cali,419,64580000,44670000,,cancelado,Cargo por costo real del evento
+EV180,2025-01-29 00:00:00,Capacitación,Comercio,Bogotá,58,13860000,8090000,,cancelado,Cargo por costo real del evento
+EV181,2025-01-30 00:00:00,Lanzamiento de producto,Tecnología,Bogotá,219,45940000,30730000,,cancelado,Cargo por costo real del evento
+EV226,2025-04-12 00:00:00,Capacitación,Comercio,Bogotá,38,9460000,5550000,,cancelado,Cargo por costo real del evento
+EV245,2025-05-19 00:00:00,Capacitación,Educación,Medellín,44,11800000,6860000,,cancelado,Cargo por costo real del evento
+EV251,2025-05-30 00:00:00,Fiesta corporativa,Financiero,Medellín,299,48350000,33270000,,cancelado,Cargo por costo real del evento
+EV292,2025-08-06 00:00:00,Feria comercial,Tecnología,Bogotá,666,57880000,42120000,,cancelado,Cargo por costo real del evento
+EV295,2025-08-09 00:00:00,Capacitación,Comercio,Medellín,43,10180000,5920000,,cancelado,Cargo por costo real del evento
+EV329,2025-10-11 00:00:00,Conferencia,Tecnología,Medellín,124,22500000,14080000,,cancelado,Cargo por costo real del evento
+EV353,2025-11-21 00:00:00,Fiesta corporativa,Financiero,Medellín,293,41870000,29170000,,cancelado,Cargo por costo real del evento
+EV393,2026-01-26 00:00:00,Capacitación,Salud,Medellín,44,11830000,7030000,,realizado,Cargo por costo real del evento
+EV394,2026-01-28 00:00:00,Conferencia,Salud,Bogotá,184,32530000,20650000,,cancelado,Cargo por costo real del evento
+EV408,2026-02-14 00:00:00,Fiesta corporativa,Financiero,Medellín,160,22100000,15660000,,cancelado,Cargo por costo real del evento
+EV417,2026-02-23 00:00:00,Conferencia,Educación,Medellín,177,29770000,18070000,,cancelado,Cargo por costo real del evento
+EV436,2026-03-17 00:00:00,Conferencia,Salud,Medellín,176,33330000,20150000,,cancelado,Cargo por costo real del evento
+EV441,2026-03-23 00:00:00,Capacitación,Salud,Medellín,52,13800000,8040000,,cancelado,Cargo por costo real del evento
+EV484,2026-05-20 00:00:00,Lanzamiento de producto,Comercio,Bogotá,285,65070000,41340000,,cancelado,Cargo por costo real del evento
+EV489,2026-05-27 00:00:00,Feria comercial,Tecnología,Medellín,614,45720000,32790000,,cancelado,Cargo por costo real del evento
+EV490,2026-05-28 00:00:00,Conferencia,Educación,Bogotá,93,15410000,9350000,,cancelado,Cargo por costo real del evento
+EV498,2026-06-12 00:00:00,Feria comercial,Comercio,Cali,682,50980000,37190000,,cancelado,Cargo por costo real del evento
+EV518,2026-07-07 00:00:00,Fiesta corporativa,Tecnología,Medellín,291,36670000,24920000,,cancelado,Cargo por costo real del evento
+EV520,2026-07-09 00:00:00,Fiesta corporativa,Financiero,Bogotá,473,65280000,45570000,,cancelado,Cargo por costo real del evento
+EV547,2026-08-17 00:00:00,Feria comercial,Comercio,Medellín,469,38830000,27770000,,cancelado,Cargo por costo real del evento
+EV551,2026-08-22 00:00:00,Conferencia,Tecnología,Medellín,249,48280000,30440000,,cancelado,Cargo por costo real del evento
+EV571,2026-09-15 00:00:00,Lanzamiento de producto,Comercio,Medellín,259,52350000,33310000,,cancelado,Cargo por costo real del evento
+EV581,2026-09-26 00:00:00,Feria comercial,Comercio,Bogotá,401,32890000,23520000,,realizado,Cargo por costo real del evento
+EV591,2026-10-09 00:00:00,Fiesta corporativa,Tecnología,Medellín,170,23370000,16520000,,cancelado,Cargo por costo real del evento
+EV601,2026-10-24 00:00:00,Fiesta corporativa,Comercio,Medellín,205,28640000,20240000,,cancelado,Cargo por costo real del evento

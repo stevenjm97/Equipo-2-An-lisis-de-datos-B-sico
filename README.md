@@ -95,5 +95,19 @@ Las conclusiones y recomendaciones estarán condicionadas a la calidad, integrid
 - Cada commit dice en su mensaje **qué** se decidió y **por qué**.
 
 ---
+| Indicador | Valor | Fórmula | Población | Periodo | Comprobado con |
+|---|---|---|---|---|---|
+| variacion de ventas entre los años 2025 y 2026 | 46,95 porcentaje | (ventas 2026 - ventas 2025)/ventas 2025 x 100 | eventos realizados | 2025-01-01/2025-10-31 - 2026-01-01/2026-10-31 | cuenta a mano: (6.899.430.000 − 4.695.100.000) ÷ 4.695.100.000 |
+| Margen de rentabilidad promedio | 25,66 porcentaje | Utilidad (Ventas - Costos) / Ventas x 100 | eventos realizados | 2025-01-01/2025-10-31 - 2026-01-01/2026-10-31 | PENDIENTE |
+| Costo real vs. estimado (%) | 11,45 porcentaje | (Costo Real - Costo Estimado) / Costo Estimado x 100 | eventos realizados | 2025-01-01/2025-10-31 - 2026-01-01/2026-10-31 | PENDIENTE |
+| Costo por evento ($) | 22.557.572,82 pesos | Costo real total / Número de eventos realizados | eventos realizados | 2025-01-01/2025-10-31 - 2026-01-01/2026-10-31 | SQL (AVG de costo_real) |
+
+4 indicadores · 2 comprobados.
+indicador	valor	fórmula	población	periodo	comprobado con
+0	variacion de ventas entre los años 2025 y 2026	46,95 porcentaje	(ventas 2026 - ventas 2025)/ventas 2025 x 100	eventos realizados	2025-01-01/2025-10-31 - 2026-01-01/2026-10-31	cuenta a mano: (6.899.430.000 − 4.695.100.000)...
+1	Margen de rentabilidad promedio	25,66 porcentaje	Utilidad (Ventas - Costos) / Ventas x 100	eventos realizados	2025-01-01/2025-10-31 - 2026-01-01/2026-10-31	
+2	Costo real vs. estimado (%)	11,45 porcentaje	(Costo Real - Costo Estimado) / Costo Estimado...	eventos realizados	2025-01-01/2025-10-31 - 2026-01-01/2026-10-31	
+3	Costo por evento ($)	22.557.572,82 pesos	Costo real total / Número de eventos realizados	eventos realizados	2025-01-01/2025-10-31 - 2026-01-01/2026-10-31	SQL (AVG de costo_real)
+
 
 Proyecto desarrollado en Estud-IA · Capa 2 · Análisis de Datos.
